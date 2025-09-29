@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<title>replit</title>
+	<link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+	<header>
+		<h1>GAME Generator</h1>
+		<p>Enter your information below and let us decide which games to play. </p>
+	</header>
+
+	<center>
+		<label>Game Type: </label>
+    <select id="type">
+      <option value="Action">Action</option>
+      <option value="Adventure">Adventure</option>
+      <option value="Role-Playing">Role-Playing</option>
+      <option value="Shooter">Shooter</option>
+      <option value="Strategy">Strategy</option>
+      <option value="Sports">Sports</option>
+      <option value="Puzzle">Puzzle</option>
+    </select>
+    <br><br>
+
+    <center>
+    <label>Game Features: </label>
+    <select id="features">
+      <option value="Single-player">Single-player</option>
+      <option value="Multiplayer">Multiplayer</option>
+      <option value="Cooperative Play">Cooperative Play</option>
+      <option value="PvP">PvP</option>
+      <option value="Open World">Open World</option>
+      <option value="Survial Mechanics">Survial Mechanics</option>
+    </select>
+    <br><br>
+      
+    <center>
+    <label>Platforms: </label>
+    <select id="platforms">
+      <option value="PC">PC</option>
+      <option value="xbox">xbox</option>
+      <option value="Nintendo">Nintendo</option>
+      <option value="Mobile">Mobile</option>
+      <option value="PlayStation">PlayStation</option>
+    </select>
+    <br><br>
+
+    <button onclick="getGame()">Find My game!</button>
+
+    <div class="outputBox">
+      <h2>Golden Ticket</h2>
+  	  <img width="20%"src="qr.png">
+		  <p id="output"> </p>
+	  </div>
+
+  </center>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,19 +1,26 @@
-function getGame(){
-  var typeInput = document.getElementById("type").value;
-  var features = document.getElementById("features").value;
-  var platforms = document.getElementById("platforms").value;
-
+function getGame(typeInput, features,platforms ){
+    
+//first, get the user inputs from choosing and save them to variables. 
+//saves what the user types into the typeInput text box to the variable comment
+//   var typeInput = document.getElementById("type").value;
+//saves what the user types into the features text box to the variable comment
+//   var features = document.getElementById("features").value;
+ //saves what the user types into the platforms text box to the variable comment
+//   var platforms = document.getElementById("platforms").value;
   console.log(typeInput);
   console.log(features);
   console.log(platforms);
 
   var game = 0
-//Action
-if (typeInput=="Action" && features== "Single-player" && platforms=="PC") 
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Action" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+if (typeInput=="Action" && features== 0 && platforms=="PC") 
 {
     game= "The Witcher 3: Wild Hunt";
 }
-else if (typeInput=="Action" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Action" && features== 1 && platforms=="PC") 
 {
     game= "Call of Duty: Warzone";
 }
@@ -33,11 +40,11 @@ else if (typeInput=="Action" && features== "Survial Mechanics" && platforms=="PC
 {
     game= "Subnautica";
 }
-else if (typeInput=="Action" && features== "Single-player" && platforms=="xbox") 
+else if (typeInput=="Action" && features== 0 && platforms=="xbox") 
 {
     game= "The Witcher 3: Wild Hunt";
 }
-else if (typeInput=="Action" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Action" && features== 1 && platforms=="xbox") 
 {
     game= "Destiny 2";
 }
@@ -57,11 +64,11 @@ else if (typeInput=="Action" && features== "Survial Mechanics" && platforms=="xb
 {
     game= "The Long Dark";
 }
-else if (typeInput=="Action" && features== "Single-player" && platforms=="Nintendo") 
+else if (typeInput=="Action" && features== 0 && platforms=="Nintendo") 
 {
     game= "The Legend of Zelda: Breath of the Wild";
 }
-else if (typeInput=="Action" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Action" && features== 1 && platforms=="Nintendo") 
 {
     game= "Super Smash Bros. Ultimate";
 }
@@ -81,11 +88,11 @@ else if (typeInput=="Action" && features== "Survial Mechanics" && platforms=="Ni
 {
     game= "Minecraft";
 }
-else if (typeInput=="Action" && features== "Single-player" && platforms=="Mobile") 
+else if (typeInput=="Action" && features== 0 && platforms=="Mobile") 
 {
     game= "Monument Valley 2";
 }
-else if (typeInput=="Action" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Action" && features== 1 && platforms=="Mobile") 
 {
     game= "PUBG Mobile";
 }
@@ -105,11 +112,11 @@ else if (typeInput=="Action" && features== "Survial Mechanics" && platforms=="Mo
 {
     game= "Last Day on Earth: Survival";
 }
-else if (typeInput=="Action" && features== "Single-player" && platforms=="PlayStation") 
+else if (typeInput=="Action" && features== 0 && platforms=="PlayStation") 
 {
     game= "God of War";
 }
-else if (typeInput=="Action" && features== "Multiplayer" && platforms=="PlayStation") 
+else if (typeInput=="Action" && features== 1 && platforms=="PlayStation") 
 {
     game= "Apex Legends";
 }
@@ -131,11 +138,15 @@ else if (typeInput=="Action" && features== "Survial Mechanics" && platforms=="Pl
 }
 
 // Adventure
-else if (typeInput=="Adventure" && features== "Single-player" && platforms=="PC") 
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Adventure" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+else if (typeInput=="Adventure" && features== 0 && platforms=="PC") 
 {
     game= "The Elder Scrolls V: Skyrim";
 }
-else if (typeInput=="Adventure" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Adventure" && features== 1 && platforms=="PC") 
 {
     game= "Sea of Thieves";
 }
@@ -155,11 +166,11 @@ else if (typeInput=="Adventure" && features== "Survial Mechanics" && platforms==
 {
     game= "Don't Starve Together";
 }
-else if (typeInput=="Adventure" && features== "Single-player" && platforms=="xbox") 
+else if (typeInput=="Adventure" && features== 0 && platforms=="xbox") 
 {
     game= "The Witcher 3: Wild Hunt";
 }
-else if (typeInput=="Adventure" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Adventure" && features== 1 && platforms=="xbox") 
 {
     game= "Sea of Thieves";
 }
@@ -179,11 +190,11 @@ else if (typeInput=="Adventure" && features== "Survial Mechanics" && platforms==
 {
     game= "The Long Dark";
 }
-else if (typeInput=="Adventure" && features== "Single-player" && platforms=="Nintendo") 
+else if (typeInput=="Adventure" && features== 0 && platforms=="Nintendo") 
 {
     game= "Hollow Knight";
 }
-else if (typeInput=="Adventure" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Adventure" && features== 1 && platforms=="Nintendo") 
 {
     game= "Rocket League";
 }
@@ -203,11 +214,11 @@ else if (typeInput=="Adventure" && features== "Survial Mechanics" && platforms==
 {
     game= "ARK: Survival Evolved";
 }
-else if (typeInput=="Adventure" && features== "Single-player" && platforms=="Mobile") 
+else if (typeInput=="Adventure" && features== 0 && platforms=="Mobile") 
 {
     game= "Monument Valley 2";
 }
-else if (typeInput=="Adventure" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Adventure" && features== 1 && platforms=="Mobile") 
 {
     game= "PUBG Mobile";
 }
@@ -227,11 +238,11 @@ else if (typeInput=="Adventure" && features== "Survial Mechanics" && platforms==
 {
     game= "Last Day on Earth: Survival";
 }
-else if (typeInput=="Adventure" && features== "Single-player" && platforms=="PlayStation") 
+else if (typeInput=="Adventure" && features== 0 && platforms=="PlayStation") 
 {
     game= "Horizon Zero Dawn";
 }
-else if (typeInput=="Adventure" && features== "Multiplayer" && platforms=="PlayStation") 
+else if (typeInput=="Adventure" && features== 1 && platforms=="PlayStation") 
 {
     game= "Overwatch";
 }
@@ -253,11 +264,15 @@ else if (typeInput=="Adventure" && features== "Survial Mechanics" && platforms==
 }
 
 //Role-Playing
-else if (typeInput=="Role-Playing" && features== "Single-player" && platforms=="PC") 
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Role-Playing" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+else if (typeInput=="Role-Playing" && features== 0 && platforms=="PC") 
 {
     game= "The Witcher 3: Wild Hunt";
 }
-else if (typeInput=="Role-Playing" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Role-Playing" && features== 1 && platforms=="PC") 
 {
     game= "Final Fantasy XIV";
 }
@@ -277,11 +292,11 @@ else if (typeInput=="Role-Playing" && features== "Survial Mechanics" && platform
 {
     game= "Fallout 4";
 }
-else if (typeInput=="Role-Playing" && features== "Single-player" && platforms=="xbox") 
+else if (typeInput=="Role-Playing" && features== 0 && platforms=="xbox") 
 {
     game= "Elden Ring";
 }
-else if (typeInput=="Role-Playing" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Role-Playing" && features== 1 && platforms=="xbox") 
 {
     game= "Sea of Thieves";
 }
@@ -301,11 +316,11 @@ else if (typeInput=="Role-Playing" && features== "Survial Mechanics" && platform
 {
     game= "State of Decay 2";
 }
-else if (typeInput=="Role-Playing" && features== "Single-player" && platforms=="Nintendo") 
+else if (typeInput=="Role-Playing" && features== 0 && platforms=="Nintendo") 
 {
     game= "Xenoblade Chronicles 2";
 }
-else if (typeInput=="Role-Playing" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Role-Playing" && features== 1 && platforms=="Nintendo") 
 {
     game= "Super Smash Bros. Ultimate";
 }
@@ -325,11 +340,11 @@ else if (typeInput=="Role-Playing" && features== "Survial Mechanics" && platform
 {
     game= "Don't Starve: Nintendo Switch Edition";
 }
-else if (typeInput=="Role-Playing" && features== "Single-player" && platforms=="Mobile") 
+else if (typeInput=="Role-Playing" && features== 0 && platforms=="Mobile") 
 {
     game= "Genshin Impact";
 }
-else if (typeInput=="Role-Playing" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Role-Playing" && features== 1 && platforms=="Mobile") 
 {
     game= "Lineage 2: Revolution";
 }
@@ -349,11 +364,11 @@ else if (typeInput=="Role-Playing" && features== "Survial Mechanics" && platform
 {
     game= "Last Day on Earth: Survival";
 }
-else if (typeInput=="Role-Playing" && features== "Single-player" && platforms=="PlayStation") 
+else if (typeInput=="Role-Playing" && features== 0 && platforms=="PlayStation") 
 {
     game= "The Witcher 3: Wild Hunt";
 }
-else if (typeInput=="Role-Playing" && features== "Multiplayer" && platforms=="PlayStation") 
+else if (typeInput=="Role-Playing" && features== 1 && platforms=="PlayStation") 
 {
     game= "Horizon Zero Dawn";
 }
@@ -375,11 +390,15 @@ else if (typeInput=="Role-Playing" && features== "Survial Mechanics" && platform
 }
 
 //Shooter
-else if (typeInput=="Shooter" && features== "Single-player" && platforms=="PC") 
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Shooter" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+else if (typeInput=="Shooter" && features== 0 && platforms=="PC") 
 {
     game= "Far Cry 5";
 }
-else if (typeInput=="Shooter" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Shooter" && features== 1 && platforms=="PC") 
 {
     game= "DOOM Eternal";
 }
@@ -399,11 +418,11 @@ else if (typeInput=="Shooter" && features== "Survial Mechanics" && platforms=="P
 {
     game= "Rust";
 }
-else if (typeInput=="Shooter" && features== "Single-player" && platforms=="xbox") 
+else if (typeInput=="Shooter" && features== 0 && platforms=="xbox") 
 {
     game= "Halo Infinite";
 }
-else if (typeInput=="Shooter" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Shooter" && features== 1 && platforms=="xbox") 
 {
     game= "Far Cry 6";
 }
@@ -423,11 +442,11 @@ else if (typeInput=="Shooter" && features== "Survial Mechanics" && platforms=="x
 {
     game= "State of Decay 2";
 }
-else if (typeInput=="Shooter" && features== "Single-player" && platforms=="Nintendo") 
+else if (typeInput=="Shooter" && features== 0 && platforms=="Nintendo") 
 {
     game= "Splatoon 3";
 }
-else if (typeInput=="Shooter" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Shooter" && features== 1 && platforms=="Nintendo") 
 {
     game= "DOOM Eternal";
 }
@@ -447,11 +466,11 @@ else if (typeInput=="Shooter" && features== "Survial Mechanics" && platforms=="N
 {
     game= "The Legend of Zelda: Breath of the Wild";
 }
-else if (typeInput=="Shooter" && features== "Single-player" && platforms=="Mobile")
+else if (typeInput=="Shooter" && features== 0 && platforms=="Mobile")
 {
     game= "Modern Combat 5: Blackout";
 }
-else if (typeInput=="Shooter" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Shooter" && features== 1 && platforms=="Mobile") 
 {
     game= "Shadowgun Legends";
 }
@@ -471,11 +490,11 @@ else if (typeInput=="Shooter" && features== "Survial Mechanics" && platforms=="M
 {
     game= "Last Day on Earth: Survival";
 }
-else if (typeInput=="Shooter" && features== "Single-player" && platforms=="PlayStation")
+else if (typeInput=="Shooter" && features== 0 && platforms=="PlayStation")
 {
     game= "Borderlands 3";
 }
-else if (typeInput=="Shooter" && features== "Multiplayer" && platforms=="PlayStation") 
+else if (typeInput=="Shooter" && features== 1 && platforms=="PlayStation") 
 {
     game= "DOOM Eternal";
 }
@@ -497,11 +516,15 @@ else if (typeInput=="Shooter" && features== "Survial Mechanics" && platforms=="P
 }
 
 //Strategy
-else if (typeInput=="Strategy" && features== "Single-player" && platforms=="PC")
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Strategyr" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+else if (typeInput=="Strategy" && features== 0 && platforms=="PC")
 {
     game= "Civilization VI";
 }
-else if (typeInput=="Strategy" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Strategy" && features== 1 && platforms=="PC") 
 {
     game= "XCOM 2";
 }
@@ -521,11 +544,11 @@ else if (typeInput=="Strategy" && features== "Survial Mechanics" && platforms=="
 {
     game= "Banished";
 }
-else if (typeInput=="Strategy" && features== "Single-player" && platforms=="xbox")
+else if (typeInput=="Strategy" && features== 0 && platforms=="xbox")
 {
     game= "Anno 1800";
 }
-else if (typeInput=="Strategy" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Strategy" && features== 1 && platforms=="xbox") 
 {
     game= "Tropico 6";
 }
@@ -545,11 +568,11 @@ else if (typeInput=="Strategy" && features== "Survial Mechanics" && platforms=="
 {
     game= "Conan Exiles"
 }
-else if (typeInput=="Strategy" && features== "Single-player" && platforms=="Nintendo")
+else if (typeInput=="Strategy" && features== 0 && platforms=="Nintendo")
 {
     game= "Mario + Rabbids Sparks of Hope";
 }
-else if (typeInput=="Strategy" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Strategy" && features== 1 && platforms=="Nintendo") 
 {
     game= "Advance Wars 1+2: Re-Boot Camp";
 }
@@ -569,11 +592,11 @@ else if (typeInput=="Strategy" && features== "Survial Mechanics" && platforms=="
 {
     game= "Minecraft"
 }
-else if (typeInput=="Strategy" && features== "Single-player" && platforms=="Mobile")
+else if (typeInput=="Strategy" && features== 0 && platforms=="Mobile")
 {
     game= "Clash of Clans";
 }
-else if (typeInput=="Strategy" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Strategy" && features== 1 && platforms=="Mobile") 
 {
     game= "Plague Inc";
 }
@@ -593,11 +616,11 @@ else if (typeInput=="Strategy" && features== "Survial Mechanics" && platforms=="
 {
     game= "Last Day on Earth: Survival"
 }
-else if (typeInput=="Strategy" && features== "Single-player" && platforms=="PlayStatio")
+else if (typeInput=="Strategy" && features== 0 && platforms=="PlayStatio")
 {
     game= "Total War: Three Kingdoms";
 }
-else if (typeInput=="Strategy" && features== "Multiplayer" && platforms=="PlayStatio") 
+else if (typeInput=="Strategy" && features== 1 && platforms=="PlayStatio") 
 {
     game= "Civilization VI";
 }
@@ -619,11 +642,15 @@ else if (typeInput=="Strategy" && features== "Survial Mechanics" && platforms=="
 }
 
 //Sports
-else if (typeInput=="Sports" && features== "Single-player" && platforms=="PC")
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Sports" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+else if (typeInput=="Sports" && features== 0 && platforms=="PC")
 {
     game= "Rocket League";
 }
-else if (typeInput=="Sports" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Sports" && features== 1 && platforms=="PC") 
 {
     game= "FIFA 23";
 }
@@ -643,11 +670,11 @@ else if (typeInput=="Sports" && features== "Survial Mechanics" && platforms=="PC
 {
     game= "Riders Republic"
 }
-else if (typeInput=="Sports" && features== "Single-player" && platforms=="xbox")
+else if (typeInput=="Sports" && features== 0 && platforms=="xbox")
 {
     game= "Golf With Your Friends";
 }
-else if (typeInput=="Sports" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Sports" && features== 1 && platforms=="xbox") 
 {
     game= "Forza Horizon 5";
 }
@@ -667,11 +694,11 @@ else if (typeInput=="Sports" && features== "Survial Mechanics" && platforms=="xb
 {
     game= "The Crew 2"
 }
-else if (typeInput=="Sports" && features== "Single-player" && platforms=="Nintendo")
+else if (typeInput=="Sports" && features== 0 && platforms=="Nintendo")
 {
     game= "Nintendo Switch Sports";
 }
-else if (typeInput=="Sports" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Sports" && features== 1 && platforms=="Nintendo") 
 {
     game= "Mario Golf: Super Rush";
 }
@@ -691,11 +718,11 @@ else if (typeInput=="Sports" && features== "Survial Mechanics" && platforms=="Ni
 {
     game= "The Legend of Zelda: Breath of the Wild"
 }
-else if (typeInput=="Sports" && features== "Single-player" && platforms=="Mobile")
+else if (typeInput=="Sports" && features== 0 && platforms=="Mobile")
 {
     game= "FIFA Mobile";
 }
-else if (typeInput=="Sports" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Sports" && features== 1 && platforms=="Mobile") 
 {
     game= "WWE SuperCard";
 }
@@ -715,11 +742,11 @@ else if (typeInput=="Sports" && features== "Survial Mechanics" && platforms=="Mo
 {
     game= "Soccer Royale"
 }
-else if (typeInput=="Sports" && features== "Single-player" && platforms=="PlayStation")
+else if (typeInput=="Sports" && features== 0 && platforms=="PlayStation")
 {
     game= "FIFA 23";
 }
-else if (typeInput=="Sports" && features== "Multiplayer" && platforms=="PlayStation") 
+else if (typeInput=="Sports" && features== 1 && platforms=="PlayStation") 
 {
     game= "Gran Turismo 7"
 }
@@ -741,11 +768,15 @@ else if (typeInput=="Sports" && features== "Survial Mechanics" && platforms=="Pl
 }
 
 //Puzzle
-else if (typeInput=="Puzzle" && features== "Single-player" && platforms=="PC")
+//use those variables and some contitionals to determine what the price of the ticket should be
+//If the typeInput is "Puzzle" and the features is "Single-player" & "Multiplayer" & "Cooperative Play" & "PvP" & "Open World" & "Survial Mechanics" 
+// and is the platforms "PC" & "xbox" & "Nintendo" & "Mobile" & "PlayStation" then the game generator 
+// will provide a game for the player
+else if (typeInput=="Puzzle" && features== 0 && platforms=="PC")
 {
     game= "The Talos Principle";
 }
-else if (typeInput=="Puzzle" && features== "Multiplayer" && platforms=="PC") 
+else if (typeInput=="Puzzle" && features== 1 && platforms=="PC") 
 {
     game= "Portal 2"
 }
@@ -765,11 +796,11 @@ else if (typeInput=="Puzzle" && features== "Survial Mechanics" && platforms=="PC
 {
     game= "The Witness"
 }
-else if (typeInput=="Puzzle" && features== "Single-player" && platforms=="xbox")
+else if (typeInput=="Puzzle" && features== 0 && platforms=="xbox")
 {
     game= "Superliminal";
 }
-else if (typeInput=="Puzzle" && features== "Multiplayer" && platforms=="xbox") 
+else if (typeInput=="Puzzle" && features== 1 && platforms=="xbox") 
 {
     game= "The Room"
 }
@@ -789,11 +820,11 @@ else if (typeInput=="Puzzle" && features== "Survial Mechanics" && platforms=="xb
 {
     game= "No Mans Sky"
 }
-else if (typeInput=="Puzzle" && features== "Single-player" && platforms=="Nintendo")
+else if (typeInput=="Puzzle" && features== 0 && platforms=="Nintendo")
 {
     game= "Labo VR Kit";
 }
-else if (typeInput=="Puzzle" && features== "Multiplayer" && platforms=="Nintendo") 
+else if (typeInput=="Puzzle" && features== 1 && platforms=="Nintendo") 
 {
     game= "The Room"
 }
@@ -813,11 +844,11 @@ else if (typeInput=="Puzzle" && features== "Survial Mechanics" && platforms=="Ni
 {
     game= "Minecraft"
 }
-else if (typeInput=="Puzzle" && features== "Single-player" && platforms=="Mobile")
+else if (typeInput=="Puzzle" && features== 0 && platforms=="Mobile")
 {
     game= "Cut the Rope";
 }
-else if (typeInput=="Puzzle" && features== "Multiplayer" && platforms=="Mobile") 
+else if (typeInput=="Puzzle" && features== 1 && platforms=="Mobile") 
 {
     game= "The Room"
 }
@@ -837,11 +868,11 @@ else if (typeInput=="Puzzle" && features== "Survial Mechanics" && platforms=="Mo
 {
     game= "Terraria"
 }
-else if (typeInput=="Puzzle" && features== "Single-player" && platforms=="PlayStation")
+else if (typeInput=="Puzzle" && features== 0 && platforms=="PlayStation")
 {
     game= "Portal 2";
 }
-else if (typeInput=="Puzzle" && features== "Multiplayer" && platforms=="PlayStation") 
+else if (typeInput=="Puzzle" && features== 1 && platforms=="PlayStation") 
 {
     game= "The Witness"
 }
@@ -862,5 +893,26 @@ else if (typeInput=="Puzzle" && features== "Survial Mechanics" && platforms=="Pl
     game= "The Talos Principle"
 }
 
-document.getElementById("output").innerHTML = "Game Type:"+ typeInput + "<br>Game Features:"+ features + "<br>platforms:" + platforms + "<br>game:"+ game
+//Lastly, set the results to display on the screen. 
+return "game:"+ game
+}
+
+function showResults(){
+    document.getElementById("output").innerHTML = getGame( document.getElementById('type').value,document.getElementById('features').value, document.getElementById('platforms').value )
+}
+
+var likes = 0
+function increaseLikes(){
+  likes = likes+1;
+  console.log(likes)
+
+ document.getElementById("likes").innerHTML = likes;
+  
+}
+
+function decreaseLikes(){
+  likes = likes-1
+  console.log(likes)
+   document.getElementById("likes").innerHTML = likes;
+  
 }
